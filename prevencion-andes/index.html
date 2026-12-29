@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrevenciónAndes | Seguridad y Salud Laboral con IA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">PrevenciónAndes</div>
+    <nav aria-label="Navegación principal">
+      <a href="#ergonomia">Ergonomía</a>
+      <a href="#senalizacion">Señalización</a>
+      <a href="#ia-seguridad">IA y Seguridad</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">Colombia · SST y Convergencia Tecnológica</p>
+      <h1>Espacios laborales seguros, saludables e inteligentes</h1>
+      <p>
+        Integramos ergonomía, cultura de prevención y visión artificial para reducir riesgos
+        en oficinas, plantas y operaciones logísticas.
+      </p>
+      <div class="hero-actions">
+        <button id="btn-checklist" type="button">Ver checklist rápido</button>
+        <a class="btn-secondary" href="#contacto">Solicitar diagnóstico</a>
+      </div>
+      <p id="checklist-msg" class="note" hidden>
+        Checklist: monitor a la altura de los ojos, rutas de evacuación libres, EPP completo y alertas activas.
+      </p>
+    </section>
+
+    <section class="grid-3">
+      <article id="ergonomia" class="card">
+        <h2>Ergonomía y espacios saludables</h2>
+        <p>
+          Evaluación de puestos, ajuste postural, iluminación adecuada y pausas activas guiadas
+          para prevenir fatiga musculoesquelética.
+        </p>
+      </article>
+
+      <article id="senalizacion" class="card">
+        <h2>Señalización y cultura de prevención</h2>
+        <p>
+          Pictogramas de alto contraste, demarcación de rutas de evacuación, brigadas activas y
+          campañas internas de autocuidado.
+        </p>
+      </article>
+
+      <article id="ia-seguridad" class="card">
+        <h2>Tecnología e IA para la seguridad</h2>
+        <p>
+          Detección preventiva de EPP, análisis de zonas críticas y tableros en la nube para toma
+          de decisiones oportuna.
+        </p>
+      </article>
+    </section>
+
+    <section id="multimedia" class="card">
+      <h2>Recursos multimedia generados con IA</h2>
+      <p class="muted">
+        Coloca tus archivos finales dentro de <code>assets/</code> con estos nombres (o actualiza la ruta).
+      </p>
+      <div class="media-grid">
+        <figure>
+          <img src="assets/imagenes/ergonomia.jpg" alt="Puesto de trabajo ergonómico en oficina" />
+          <figcaption>Imagen IA: estación ergonómica</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="metadata">
+            <source src="assets/videos/recorrido-seguro.mp4" type="video/mp4" />
+            Tu navegador no soporta video HTML5.
+          </video>
+          <figcaption>Video IA: recorrido preventivo</figcaption>
+        </figure>
+        <figure>
+          <audio controls preload="metadata">
+            <source src="assets/audio/jingle-prevencion.mp3" type="audio/mpeg" />
+            Tu navegador no soporta audio HTML5.
+          </audio>
+          <figcaption>Audio/Canción IA: campaña de prevención</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Solicitar diagnóstico</h2>
+      <form id="form-diagnostico">
+        <label>
+          Nombre de la empresa
+          <input type="text" name="empresa" required placeholder="Ej. Logística Andina S.A.S." />
+        </label>
+        <label>
+          Correo corporativo
+          <input type="email" name="correo" required placeholder="contacto@empresa.com.co" />
+        </label>
+        <label>
+          Área prioritaria
+          <select name="area">
+            <option value="Ergonomía">Ergonomía y espacios saludables</option>
+            <option value="Señalización">Señalización y cultura de prevención</option>
+            <option value="IA Seguridad">Tecnología e IA para la seguridad</option>
+          </select>
+        </label>
+        <button type="submit">Registrar solicitud</button>
+      </form>
+      <p id="estado-form" class="note" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>PrevenciónAndes · Proyecto ACA Informática y Convergencia Tecnológica</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
